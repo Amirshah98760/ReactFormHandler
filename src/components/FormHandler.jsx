@@ -1,13 +1,13 @@
 import React, { useState } from "react";
 
 const FormHandler = () => {
-  const [showForm, setShowForm] = useState(true);
+  const [showForm, setShowForm] = useState(false);
   const [errors, setErrors] = useState({});
   const [formData, setFormData] = useState({
     name: "",
     lastName: "",
     email: "",
-    contactNumber: "",
+    contactNumber: "+92",
     address: "",
     city: "",
     state: "",
@@ -51,7 +51,7 @@ const FormHandler = () => {
       name: "",
       lastName: "",
       email: "",
-      contactNumber: "",
+      contactNumber: "+92",
       address: "",
       city: "",
       state: "",
@@ -66,7 +66,7 @@ const FormHandler = () => {
     <div className="flex justify-end w-full max-w-2xl">
         <button
         onClick={() => setShowForm(!showForm)}
-        className="mb-6 bg-gray-700 text-white px-4 py-2 rounded hover:bg-gray-800"
+        className="mb-6 bg-gray-700 text-white px-4 py-2 rounded hover:bg-gray-800  cursor-pointer"
       >
         {showForm ? "Hide Form" : "Show Form"}
       </button>
@@ -198,7 +198,7 @@ const FormHandler = () => {
             {/* Submit */}
             <button
               type="submit"
-              className="w-full bg-blue-600 text-white py-2 rounded hover:bg-blue-700"
+              className="w-full bg-blue-600 text-white py-2 rounded hover:bg-blue-700 cursor-pointer"
             >
               Submit
             </button>
